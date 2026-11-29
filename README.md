@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm A Kishore Kumar
 
-### ☁️ Aspiring **Cloud & DevOps Engineer** | **Software Developer**
+### ☁️ Aspiring **Software Enginner**
 
 ---
 
