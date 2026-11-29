@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm A Kishore Kumar
 
-###### 💻 Aspiring Software Engineer | Cloud & DevOps  | Full-Stack Developmen
+### 💻 Aspiring Software Engineer | Cloud & DevOps  | Full-Stack Developmen
 
 ---
 
