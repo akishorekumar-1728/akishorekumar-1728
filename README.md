@@ -1,36 +1,32 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Hi 👋, I'm A Kishore Kumar
 
-### 💻 Aspiring Software Engineer | Cloud & DevOps  | Full-Stack Development
+### 💻 Aspiring Software Engineer | Cloud & DevOps | Full-Stack Development
 
 ---
 
-</div>
+\</div>
 
 - 🎓 Final-Year **B.Tech Information Technology Student** at **Kumaraguru College of Technology (KCT)**, Coimbatore.
-- ☁️ Focused on **Cloud Computing and Infrastructure** with **AWS** and **Microsoft Azure**.
-- ⚙️ Skilled in **DevOps and Automation** using **Linux, Git, Docker, Kubernetes, Terraform, Jenkins, and CI/CD**.
-- 💻 Experienced in **Programming** with **Python, C++, JavaScript, and SQL**.
-- 🌐 Building **Full-Stack Applications** using **React.js, Node.js, Express.js, FastAPI, Flask, and MongoDB**.
-- 📊 Working with **Monitoring and Observability** tools such as **Prometheus, Grafana, and Azure Monitor**.
-<br>
+- ☁️ Exploring **Cloud Computing** with **AWS and Microsoft Azure**.
+- ⚙️ Working with **DevOps and Automation** using **Docker, Kubernetes, Terraform, Jenkins, and CI/CD**.
+- 💻 Programming with **Python, C++, JavaScript, and SQL**.
+- 🌐 Developing **Full-Stack Applications** using **React.js, Node.js, Express.js, and FastAPI**.
+- 📊 Familiar with **Monitoring and Observability** using **Prometheus, Grafana, and Azure Monitor**.
+- 📫 **Email:** [akishorekumar1728@gmail.com](mailto\:akishorekumar1728@gmail.com)
 
-- 📫 Reach me at [**akishorekumar1728@gmail.com**](mailto:akishorekumar1728@gmail.com)
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="325" alt="Coding"/>
+\<img align="right" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="325" alt="Coding"/>
 
 ### Connect with me:
 
-<a href="https://www.linkedin.com/in/a-kishore-kumar-ba310a291" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="45" height="45" alt="LinkedIn"/>
-</a>
+\<a href="[https://www.linkedin.com/in/a-kishore-kumar-ba310a291](https://www.linkedin.com/in/a-kishore-kumar-ba310a291)" target="\_blank"> \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" width="40" height="40" alt="LinkedIn"/> \</a>
 
 ### Languages and Tools:
 
-<img src="https://skillicons.dev/icons?i=python,cpp,react,nodejs,azure,aws,docker,kubernetes,terraform" />
+\<img src="[https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,azure,aws,docker,kubernetes,terraform,prometheus,grafana,mysql](https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,azure,aws,docker,kubernetes,terraform,prometheus,grafana,mysql)" />
 
-<br><br><br>
+\<br>\<br>
 
 ---
 
@@ -42,9 +38,10 @@
 - 🏅 [C++ Programming](https://www.udemy.com/certificate/UC-26982082-6fa6-424a-923f-95b9367626cf/) – Udemy
 - 🏅 [Introduction to Software Engineering](https://www.coursera.org/account/accomplishments/verify/2L5GALXE6MUC) – IBM (Coursera)
 
-<br>
+---
 
 ## 💬 Quote
+
 > "Great things are done by a series of small things brought together." — Vincent van Gogh
 
 ⭐ **Thanks for visiting my profile!**
