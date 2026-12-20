@@ -8,12 +8,12 @@
 
 </div>
 
-- 🎓 Final-Year **B.Tech Information Technology Student** at **Kumaraguru College of Technology (KCT)**, Coimbatore.
-- ☁️ Focused on **Cloud Computing and Infrastructure** with **AWS** and **Microsoft Azure**.
-- ⚙️ Skilled in **DevOps and Automation** using **Linux, Git, Docker, Kubernetes, Terraform, Jenkins, and CI/CD**.
-- 💻 Experienced in **Programming** with **Python, C++, JavaScript, and SQL**.
-- 🌐 Building **Full-Stack Applications** using **React.js, Node.js, Express.js, FastAPI, Flask, and MongoDB**.
-- 📊 Working with **Monitoring and Observability** tools such as **Prometheus, Grafana, and Azure Monitor**.
+- 🎓 Final-Year B.Tech Information Technology Student at Kumaraguru College of Technology (KCT), Coimbatore.
+- ☁️ Exploring Cloud Computing with AWS and Microsoft Azure.
+- ⚙️ Working with DevOps and Automation using Docker, Kubernetes, Terraform, Jenkins, and CI/CD.
+- 💻 Programming with Python, C++, JavaScript, and SQL.
+- 🌐 Developing Full-Stack Applications using React.js, Node.js, Express.js, and FastAPI.
+- 📊 Familiar with Monitoring and Observability using Prometheus, Grafana, and Azure Monitor.
 <br>
 
 - 📫 Reach me at [**akishorekumar1728@gmail.com**](mailto:akishorekumar1728@gmail.com)
