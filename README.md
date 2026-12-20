@@ -9,24 +9,26 @@
 \</div>
 
 - 🎓 Final-Year **B.Tech Information Technology Student** at **Kumaraguru College of Technology (KCT)**, Coimbatore.
-- ☁️ Exploring **Cloud Computing** with **AWS and Microsoft Azure**.
-- ⚙️ Working with **DevOps and Automation** using **Docker, Kubernetes, Terraform, Jenkins, and CI/CD**.
+- ☁️ Working with **Cloud Platforms** – AWS and Microsoft Azure.
+- ⚙️ Exploring **DevOps and Automation** – Docker, Kubernetes, Terraform, Jenkins, and CI/CD.
 - 💻 Programming with **Python, C++, JavaScript, and SQL**.
-- 🌐 Developing **Full-Stack Applications** using **React.js, Node.js, Express.js, and FastAPI**.
-- 📊 Familiar with **Monitoring and Observability** using **Prometheus, Grafana, and Azure Monitor**.
-- 📫 **Email:** [akishorekumar1728@gmail.com](mailto\:akishorekumar1728@gmail.com)
+- 🌐 Building **Full-Stack Applications** using React.js, Node.js, Express.js, FastAPI, and Flask.
+- 📊 Exploring **Monitoring and Observability** with Prometheus, Grafana, and Azure Monitor.
+- 📫 Reach me at [**akishorekumar1728@gmail.com**](mailto\:akishorekumar1728@gmail.com)
 
-\<img align="right" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="325" alt="Coding"/>
+\<img align="right" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="300" alt="Coding"/>
 
 ### Connect with me:
 
-\<a href="[https://www.linkedin.com/in/a-kishore-kumar-ba310a291](https://www.linkedin.com/in/a-kishore-kumar-ba310a291)" target="\_blank"> \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" width="40" height="40" alt="LinkedIn"/> \</a>
+\<a href="[https://www.linkedin.com/in/a-kishore-kumar-ba310a291](https://www.linkedin.com/in/a-kishore-kumar-ba310a291)" target="\_blank">
+\<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="40" height="40" alt="LinkedIn"/>
+\</a>
 
 ### Languages and Tools:
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,azure,aws,docker,kubernetes,terraform,prometheus,grafana,mysql](https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,azure,aws,docker,kubernetes,terraform,prometheus,grafana,mysql)" />
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,express,fastapi,flask,aws,azure,docker,kubernetes,terraform,jenkins,prometheus,grafana,mysql,mongodb,git,github,linux](https://skillicons.dev/icons?i=python,cpp,js,react,nodejs,express,fastapi,flask,aws,azure,docker,kubernetes,terraform,jenkins,prometheus,grafana,mysql,mongodb,git,github,linux)"/> \</p>
 
-\<br>\<br>
+\<br>
 
 ---
 
